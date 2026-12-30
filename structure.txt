@@ -1,0 +1,22 @@
+.
+├── .github/workflows/build.yml
+├── Makefile
+├── README.md
+├── PROGRESS.md
+├── build.bat
+├── build.sh
+├── main.go
+├── phonetool.json
+├── internal/
+│   ├── oscontrol/
+│   │   ├── control.go
+│   │   ├── control_windows.go
+│   │   ├── control_darwin.go
+│   │   └── control_linux.go
+│   └── server/
+│       ├── handler.go
+│       └── discovery.go
+└── web/
+    ├── index.html
+    ├── style.css
+    └── script.js
